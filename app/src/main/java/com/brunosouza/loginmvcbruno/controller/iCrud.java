@@ -3,9 +3,9 @@ package com.brunosouza.loginmvcbruno.controller;
 import java.util.List;
 
 public interface iCrud<T> {
-    public boolean incluir(T obj);
-    public boolean alterar(T obj);
-    public boolean deletar(T obj);
-    public List<T> listar();
 
+    boolean incluir(T obj);
+    boolean alterar(T obj);
+    boolean deletar(T obj);
+    List<T> listar();
 }

@@ -2,16 +2,15 @@ package com.brunosouza.loginmvcbruno.controller;
 
 import android.content.ContentValues;
 import android.content.Context;
-
 import com.brunosouza.loginmvcbruno.datamodel.UsuarioDataModel;
 import com.brunosouza.loginmvcbruno.datasource.AppDataBase;
 import com.brunosouza.loginmvcbruno.model.Usuario;
-
-import java.util.Collections;
 import java.util.List;
 
 public class UsuarioController extends AppDataBase implements iCrud<Usuario> {
+
     ContentValues dadosDoObjeto;
+
     public UsuarioController(Context context) {
         super(context);
     }
@@ -27,26 +26,27 @@ public class UsuarioController extends AppDataBase implements iCrud<Usuario> {
 
     @Override
     public boolean alterar(Usuario obj) {
+        // Implementar a lógica para alterar
         return false;
     }
 
     @Override
     public boolean deletar(Usuario obj) {
+        // Implementar a lógica para deletar
         return false;
     }
 
     @Override
-    public List listar() {
-        return Collections.emptyList();
+    public List<Usuario> listar() {
+        // Implementar a lógica para listar
+        return null;
     }
 
-    public boolean usuarioeSenha(String username, String password) {
-        return checkUserPassword(username, password);
+    public boolean usuarioExiste(String email) {
+        return checkUser(email);
     }
 
-    public boolean usuario(String user){
-        return checkUser(user);
+    public boolean usuarioESenhaExistem(String email, String senha) {
+        return checkUserPassword(email, senha);
     }
-
-
 }

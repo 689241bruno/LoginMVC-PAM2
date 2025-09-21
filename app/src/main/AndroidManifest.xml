@@ -11,6 +11,8 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.LoginmvcBruno">
+        <activity android:name=".view.HomeActivity" />
+        <activity android:name=".view.CadastroActivity" />
         <activity
             android:name=".view.MainActivity"
             android:exported="true">

@@ -1,80 +1,50 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
-    android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="16dp"
     tools:context=".view.MainActivity">
 
-    <ImageView
-        android:id="@+id/imageView"
-        android:layout_width="194dp"
-        android:layout_height="498dp"
-        android:src="@drawable/logo"
-        tools:ignore="MissingConstraints"
-        tools:layout_editor_absoluteX="108dp"
-        tools:layout_editor_absoluteY="-129dp" />
-
-    <EditText
-        android:id="@+id/nomeInput"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:hint="Informe seu nome"
-        android:padding="15dp"
-
-        android:layout_marginStart="15dp"
-        android:layout_marginEnd="15dp"
-
-        tools:ignore="MissingConstraints"
-        tools:layout_editor_absoluteX="0dp"
-        tools:layout_editor_absoluteY="222dp" />
-
-    <EditText
-        android:id="@+id/emailInput"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:hint="Informe seu email"
-        android:padding="15dp"
-
-        android:layout_marginStart="15dp"
-        android:layout_marginEnd="15dp"
-        tools:ignore="MissingConstraints"
-        tools:layout_editor_absoluteX="0dp"
-        tools:layout_editor_absoluteY="298dp" />
-
-    <EditText
-        android:id="@+id/senhaInput"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-
-        android:layout_marginStart="15dp"
-        android:layout_marginEnd="15dp"
-        android:hint="Informe sua senha"
-        android:padding="15dp"
-        tools:ignore="MissingConstraints"
-        tools:layout_editor_absoluteX="0dp"
-        tools:layout_editor_absoluteY="382dp" />
-
-    <Button
-        android:id="@+id/cadastrar"
+    <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        tools:layout_editor_absoluteX="16dp"
-        tools:layout_editor_absoluteY="458dp"
-        android:backgroundTint="#F44336"
-        android:text="Cadastrar"
-        tools:ignore="MissingConstraints" />
+        android:text="Login MVC"
+        android:textSize="24sp"
+        android:layout_marginBottom="32dp"/>
+
+    <EditText
+        android:id="@+id/edt_email"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="E-mail"
+        android:inputType="textEmailAddress"
+        android:layout_marginBottom="16dp"/>
+
+    <EditText
+        android:id="@+id/edt_senha"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Senha"
+        android:inputType="textPassword"
+        android:layout_marginBottom="32dp"/>
 
     <Button
-        android:id="@+id/entrar"
-        android:layout_width="wrap_content"
+        android:id="@+id/btn_entrar"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:backgroundTint="#212121"
         android:text="Entrar"
-        tools:ignore="MissingConstraints"
-        tools:layout_editor_absoluteX="307dp"
-        tools:layout_editor_absoluteY="458dp" />
+        android:layout_marginBottom="8dp"/>
 
+    <Button
+        android:id="@+id/btn_cadastrar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Cadastrar"
+        android:backgroundTint="#F44336"/>
 
-</androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>
